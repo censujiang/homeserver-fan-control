@@ -1,5 +1,14 @@
 # HomeServer Fan Control
 
+> [!WARNING]
+> **生产环境不可用 — 未经充分验证 / NOT FOR PRODUCTION USE — INSUFFICIENTLY VALIDATED.**
+>
+> 本项目仅供实验、开发和测试。真实硬件调速、不同机型兼容性及异常情况下的散热保护均未经充分验证。即使已有正式发行版，也不代表具备生产环境安全性。请勿在生产环境部署或依赖本项目进行无人值守的风扇控制。
+>
+> This project is for experimental development and testing only. Real hardware fan control, platform compatibility and thermal protection under failure conditions have not been sufficiently validated. A stable release label does not establish production readiness. Do not deploy in production or rely on it for unattended fan control.
+>
+> 对于 iMana GPU 温度触发的限时全速加速，可参见 / For temperature-triggered, time-limited iMana GPU fan boost, see [iMana GPU Boost](https://github.com/censujiang/imana-gpu-boost). 部署前仍需实机验证 / Hardware validation is still required before deployment.
+
 [简体中文](#简体中文) | [English](#english)
 
 [![Build and verify](https://github.com/censujiang/homeserver-fan-control/actions/workflows/ci.yml/badge.svg)](https://github.com/censujiang/homeserver-fan-control/actions/workflows/ci.yml)
